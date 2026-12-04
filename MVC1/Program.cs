@@ -1,3 +1,5 @@
+using MVC1.CustomMiddlewares;
+
 namespace MVC1
 {
     public class Program
@@ -11,7 +13,18 @@ namespace MVC1
 
             var app = builder.Build();
 
+            app.UseMiddleware<RequestTimingMiddleware>();
 
+            //app.Use(
+
+            //    async (context, next) =>
+            //    {
+            //        Console.WriteLine("request received");
+            //        await next.Invoke();
+            //        Console.WriteLine("request processed");
+
+            //    }
+            //    );
 
 
 

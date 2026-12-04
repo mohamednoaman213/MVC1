@@ -27,11 +27,11 @@ namespace MVC1.Controllers
                           //{
                           //    return 200;
                           //}
-
-        public ViewResult Index()
-        {
-            return View();
-        }
+                           
+        //public ViewResult Index()
+        //{
+        //    return View();
+        //}
 
         //public JsonResult GetProducts()
         //{
@@ -60,16 +60,16 @@ namespace MVC1.Controllers
         //        return Json (new Product() { Id = 1,Name="Laptop" });
         //}
 
-        public IActionResult RedirectToLink()
-        {
-            return Redirect("https://routeeg.com/assignments/6b12a8a0e510b2ab73ed86d1");
-        }
+        //public IActionResult RedirectToLink()
+        //{
+        //    return Redirect("https://routeeg.com/assignments/6b12a8a0e510b2ab73ed86d1");
+        //}
 
-        public IActionResult DownloadFile()
-        {
-            var file = System.IO.File.ReadAllBytes("path");
-           return File(file,"Application/File type","fileName");
+        //public IActionResult DownloadFile()
+        //{
+        //    var file = System.IO.File.ReadAllBytes("path");
+        //   return File(file,"Application/File type","fileName");
 
-        }
+        //}
     }
 }
